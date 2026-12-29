@@ -32,36 +32,36 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by Banco de Cabo Verde — 26 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-29 by Banco de Cabo Verde — 26 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| BRL | CVE | buy | 18.27 |
-| BRL | CVE | sell | 18.27 |
-| CAD | CVE | buy | 71.735 |
-| CAD | CVE | sell | 71.876 |
-| CHF | CVE | buy | 119.15441 |
-| CHF | CVE | sell | 119.28217 |
-| CNY | CVE | buy | 15.40552 |
-| CNY | CVE | sell | 15.40552 |
-| DKK | CVE | buy | 14.73654 |
-| DKK | CVE | sell | 14.76343 |
+| BRL | CVE | buy | 18.189 |
+| BRL | CVE | sell | 18.189 |
+| CAD | CVE | buy | 71.899 |
+| CAD | CVE | sell | 72.04 |
+| CHF | CVE | buy | 119.30929 |
+| CHF | CVE | sell | 119.43705 |
+| CNY | CVE | buy | 15.45302 |
+| CNY | CVE | sell | 15.45302 |
+| DKK | CVE | buy | 14.73832 |
+| DKK | CVE | sell | 14.76521 |
 | EUR | CVE | buy | 110.265 |
 | EUR | CVE | sell | 110.265 |
-| GBP | CVE | buy | 131.634 |
-| GBP | CVE | sell | 131.937 |
-| JPY | CVE | buy | 0.63773 |
-| JPY | CVE | sell | 0.639 |
-| NOK | CVE | buy | 10.36443 |
-| NOK | CVE | sell | 10.39133 |
-| SEK | CVE | buy | 9.81019 |
-| SEK | CVE | sell | 9.83876 |
-| USD | CVE | buy | 103.163 |
-| USD | CVE | sell | 103.365 |
+| GBP | CVE | buy | 131.842 |
+| GBP | CVE | sell | 132.145 |
+| JPY | CVE | buy | 0.63461 |
+| JPY | CVE | sell | 0.63588 |
+| NOK | CVE | buy | 10.36072 |
+| NOK | CVE | sell | 10.38762 |
+| SEK | CVE | buy | 9.80144 |
+| SEK | CVE | sell | 9.83001 |
+| USD | CVE | buy | 103.172 |
+| USD | CVE | sell | 103.374 |
 | XOF | CVE | buy | 0.1681 |
 | XOF | CVE | sell | 0.1681 |
-| ZAR | CVE | buy | 5.705 |
-| ZAR | CVE | sell | 5.907 |
+| ZAR | CVE | buy | 5.68 |
+| ZAR | CVE | sell | 5.882 |
 
 </details>
 
